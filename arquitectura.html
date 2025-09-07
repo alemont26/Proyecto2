@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicaciones Híbridas</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a class="Logo" href="index.html">Aplicaciones Híbridas</a></li>
+            <br>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="arquitectura.html">Arquitectura y Funcionamiento</a></li>
+            <li><a href="frameworks.html">Frameworks y Tecnologías</a></li>
+            <li><a href="ventajas_desventajas.html">Ventajas y Desventajas</a></li>
+            <li><a href="casos_practicos.html">Casos de Uso Práctico</a></li>
+            <li><a href="tendencia_futura.html">Proceso de Desarrollo y Tendencias Futuras</a></li>
+        </ul>
+    </nav>
+    <div class="contenedor_banner">
+        <img class="banner" src="img/banner.jpeg" alt="banner">
+        <div class="Titulo_Banner">Arquitectura y Funcionamiento</div>
+    </div>
+    <div class="contenido">
+        <div class="imagen_texto">
+            <img src="https://lh5.googleusercontent.com/Pc9u4c0bnKMDDq2sgs_xPJvj-j_KJo3DyGvapoFZTlucTcjznyy9yebZINWNmLayKaU6zg2MLYbA0HAucA1xi5bYfBcGdV6qcFn5Bakrev0lrInYHNNNx76c3IiLKNtXF3jWUO0uZNh9X6eWlWCFY0ewAchLX5oOnUC4GATe21qWHoRgfQRLOg=w1280" alt="" style="width: 200px; height: 200px;">
+            <p>
+                La arquitectura de una aplicación híbrida se fundamenta en varios componentes clave que trabajan en conjunto. La capa de presentación web utiliza tecnologías web estándar (HTML5, CSS3, JavaScript) para crear la interfaz de usuario, siendo responsable de la lógica de presentación y la interacción inicial con el usuario. El puente nativo actúa como intermediario entre el código web y las funcionalidades nativas del dispositivo, siendo crucial para acceder a características como cámara, GPS, contactos y notificaciones push. El WebView es el componente nativo que renderiza el contenido web dentro de la aplicación, donde cada plataforma móvil proporciona su propia implementación con diferentes capacidades y rendimiento. Los plugins y extensiones son módulos específicos que extienden las capacidades de la aplicación híbrida, permitiendo acceso a funcionalidades nativas adicionales no disponibles en el WebView estándar. Las aplicaciones híbridas siguen un modelo de ejecución único donde el código JavaScript se ejecuta dentro del contexto del WebView, pero puede invocar funciones nativas a través del puente de comunicación. Este modelo permite mantener la lógica de negocio en JavaScript mientras se accede a capacidades específicas del hardware cuando es necesario. 
+            </p>
+        </div>
+
+        <div style="text-align: center; margin: 70px;" >
+            <a class="BtnSiguientePagina" href="frameworks.html">Frameworks y Tecnologías</a>
+        </div>
+
+    </div>
+</body>
+</html>
